@@ -1,0 +1,4 @@
+- Students may borrow up to 3 books at a time for 14 days.
+- Faculty members may borrow up to 6 books for 30 days.
+- Late returns incur a fine of ₹5 per day per book.
+- Damaged or lost books must be replaced or paid for at full retail price.
